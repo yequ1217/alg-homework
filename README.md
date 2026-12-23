@@ -19,6 +19,10 @@
 | [HW7](HW7/) | 第七週 | LCS 動態規劃 v.s. 遞迴 | [lcs.py](HW7/lcs.py) | [README](HW7/README.md) |
 | [HW8](HW8/) | 第8週 | TSP 五種優化方法 | [tsp.py](HW8/tsp.py) | [README](HW8/README.md) |
 | [HW9](HW9/) | 第9週 | 五個搜尋演算法問題 | [search.py](HW9/search.py) | [README](HW9/README.md) |
+| [HW11](HW11/) | ?11 | ?????????/????? | [hw11.py](HW11/hw11.py) | [README](HW11/README.md) |
+| [HW12](HW12/) | ?12 | ??????????? | - | [README](HW12/README.md) |
+| [HW13](HW13/) | ?13 | ? AI/minilib ? Lean ???? | [logic_demo.lean](HW13/logic_demo.lean) | [README](HW13/README.md) |
+| [HW14](HW14/) | ?14 | ? Lean ?????? | [Fib.lean](HW14/Fib.lean) | [README](HW14/README.md) |
 
 ## 執行方式
 
