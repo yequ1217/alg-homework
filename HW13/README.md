@@ -12,4 +12,4 @@
    - `imp_trans`：蘊涵傳遞，以 `intro` 與 `apply` 組合
 4. 執行檢查：`lean HW13/logic_demo.lean`，或放入 minilib 專案後 `lake build`。
 
-本說明與 Lean 範例由 opencode 撰寫。
+程式碼由 opencode 寫的

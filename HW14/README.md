@@ -9,4 +9,4 @@
 3. `fib_pos`（`n > 0 -> fib n > 0`）以歸納/案例分析：排除 `n=0`、化簡 `n=1`、對 `n+2` 用歸納假設 `fib (n+1) > 0` 推得。
 4. 執行檢查：`lean HW14/Fib.lean`（需 Lean 4 / elan），並以 `#eval fib 10` 驗證結果為 55。
 
-本說明與 Lean 範例由 opencode 撰寫。
+程式碼由 opencode 寫的

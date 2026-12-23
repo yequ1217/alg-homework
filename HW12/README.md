@@ -9,4 +9,4 @@
 3. 可判定性與複雜度：P、NP、NP-Complete 定義與停機問題不可判定；串連 HW3 SAT、HW8 TSP。
 4. 整理重點：DFA 轉移函數 `δ(q,a)`、正則 expression / DFA / NFA / 正則文法等價、P（多項式時間可解）與 NP（多項式時間可驗證）的差別。
 
-本說明由 opencode 撰寫。
+程式碼由 opencode 寫的
